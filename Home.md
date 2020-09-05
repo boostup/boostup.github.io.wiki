@@ -2,7 +2,8 @@
 
 For each item in [portafolio](boostup.github.io)
 
-- Why it is not productin ready (i.e. games such as Yahtzee can be tempered with through the Chrome/React Devtools inspector)
+- Change the HTML title to the name of the app
+- Why it is not production-ready (i.e. games such as Yahtzee can be tempered with through the Chrome/React Devtools inspector)
 - React or other technical features
 - Technical or other diffuclties encounters
 - What have I learned / what would I do differently (i.e. better to use Context than component props drilling)
