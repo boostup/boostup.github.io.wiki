@@ -1,6 +1,6 @@
 # TODO 
 
-For each item in [portafolio](boostup.github.io)
+For each item in [portafolio](https://boostup.github.io)
 
 - Change the HTML title to the name of the app
 - Use packages like reactour or react-joyride to provide instructions or when a presentation is needed
