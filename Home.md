@@ -6,6 +6,7 @@ For each item in [portafolio](https://boostup.github.io)
 - package.json
     - Change the "name" prop
     - Are dependencies without any security vulnerability (npm audit fix)
+- use exercise handouts to gather specs about demo app
 - Use packages like reactour or react-joyride to provide instructions or when a presentation is needed
 - Why it is not production-ready (i.e. games such as Yahtzee can be tempered with through the Chrome/React Devtools inspector or some demos are so small that all component files lie at the root of the `src` dir)
 - React or other technical features
