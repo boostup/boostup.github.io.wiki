@@ -1,5 +1,10 @@
 # TODO 
 
+## Sections
+- [ ] a section that explains how a work using git branches + netflify dev, staging & master automated deploys
+
+## Portfolio items
+
 For each item in [portafolio](https://boostup.github.io)
 
 - Change the HTML title to the name of the app
